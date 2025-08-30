@@ -1,0 +1,52 @@
+# Core Python packages
+python-dotenv
+pydantic
+pydantic-settings
+
+# Telegram scraping
+telethon
+asyncio-mqtt
+
+# Database
+psycopg2-binary
+sqlalchemy
+alembic
+
+# Data processing
+pandas
+numpy
+python-dateutil
+
+# Computer Vision & ML
+ultralytics
+opencv-python
+pillow
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Data transformation
+dbt-core
+dbt-postgres
+
+# Utilities
+click
+rich
+tqdm
+pathlib2
+
+# Development & testing
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+
+# Logging & monitoring
+structlog
+sentry-sdk
+
+# Configuration management
+pyyaml
+toml

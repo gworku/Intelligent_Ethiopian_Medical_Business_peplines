@@ -1,0 +1,37 @@
+# Core Python packages
+python-dotenv
+pydantic
+pydantic-settings
+
+# Database
+psycopg2-binary
+sqlalchemy
+alembic
+
+# Data processing
+pandas
+numpy
+python-dateutil
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Utilities
+click
+rich
+tqdm
+pathlib2
+
+# Development & testing
+pytest
+pytest-asyncio
+black
+flake8
+
+# Logging & monitoring
+structlog
+
+# Configuration management
+pyyaml
+toml
